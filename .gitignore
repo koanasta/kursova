@@ -1,0 +1,13 @@
+# Ignore Python virtual environment
+lab/
+venv/
+.venv/
+ENV/
+
+# Ignore PyCharm internal configurations
+.idea/
+
+# Ignore local SQLite database and cache
+*.db
+__pycache__/
+*.pyc
